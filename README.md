@@ -299,6 +299,7 @@ A curated, categorized collection of **free public APIs** for developers — gre
 
 | API | Description | Auth | HTTPS | Link |
 |---|---|---|---|---|
+| B2B Influencers | Find creators by topic, platform and follower range | No | Yes | [Link](https://b2binfluencer.marketing/for-agents/) |
 | Reddit API | Posts, comments, subreddits | OAuth | Yes | [Link](https://www.reddit.com/dev/api/) |
 | Twitch API | Streams, users, clips | OAuth | Yes | [Link](https://dev.twitch.tv/docs/api/) |
 | Mastodon | Open federated social network API | OAuth (per instance) | Yes | [Link](https://docs.joinmastodon.org/api/) |
