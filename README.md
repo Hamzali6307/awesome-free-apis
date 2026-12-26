@@ -127,6 +127,7 @@ A curated, categorized collection of **free public APIs** for developers — gre
 | IEX Cloud | Financial market data | apiKey | Yes | [Link](https://iexcloud.io/docs/api/) |
 | Frankfurter | Historical & current forex rates (ECB data) | No | Yes | [Link](https://www.frankfurter.app/) |
 | Nasdaq Data Link | Financial & economic datasets | apiKey | Yes | [Link](https://docs.data.nasdaq.com/) |
+| Shuka Planet | AI subscription price comparison with a free public JSON API (operator-submitted; also sells subscriptions) | No | Yes | [Link](https://shukaplanet.com/api/prices.json) |
 
 ## Calendar & Holidays
 
