@@ -108,6 +108,7 @@ A curated, categorized collection of **free public APIs** for developers — gre
 | CoinGecko | Crypto prices, market data | No | Yes | [Link](https://www.coingecko.com/en/api) |
 | CoinCap | Real-time crypto pricing | No | Yes | [Link](https://docs.coincap.io/) |
 | Binance | Public market data & trading (advanced) | No / apiKey | Yes | [Link](https://binance-docs.github.io/apidocs/) |
+| Bitpont | Aave V3 USDC supply rates and reserve liquidity on Base and Ethereum | No | Yes | [Link](https://www.bitpont.com/developers/api-reference/) |
 | Blockchair | Multi-blockchain explorer API | apiKey ⚠️ | Yes | [Link](https://blockchair.com/api/docs) |
 | Etherscan | Ethereum blockchain data | apiKey | Yes | [Link](https://docs.etherscan.io/) |
 
