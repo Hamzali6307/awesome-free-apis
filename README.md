@@ -126,6 +126,7 @@ A curated, categorized collection of **free public APIs** for developers — gre
 | Alpha Vantage | Stocks, forex, crypto data | apiKey | Yes | [Link](https://www.alphavantage.co/documentation/) |
 | IEX Cloud | Financial market data | apiKey | Yes | [Link](https://iexcloud.io/docs/api/) |
 | Frankfurter | Historical & current forex rates (ECB data) | No | Yes | [Link](https://www.frankfurter.app/) |
+| Leadsets | B2B people and company search, contact enrichment, email verification | apiKey | Yes | [Link](https://www.leadsets.ai/docs/api/people-search) |
 | Nasdaq Data Link | Financial & economic datasets | apiKey | Yes | [Link](https://docs.data.nasdaq.com/) |
 
 ## Calendar & Holidays
